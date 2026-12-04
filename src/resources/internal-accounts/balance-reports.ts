@@ -314,7 +314,7 @@ export namespace BalanceReportCreateParams {
 
     /**
      * The type of `vendor_code` being reported. Can be one of `bai2`, `bankprov`,
-     * `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`, `evolve`,
+     * `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`,
      * `goldman_sachs`, `iso20022`, `jpmc`, `mx`, `silvergate`, `swift`, or `us_bank`.
      */
     vendor_code_type: string | null;
