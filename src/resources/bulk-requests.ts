@@ -174,8 +174,7 @@ export interface BulkRequestCreateParams {
     | 'ledger_account'
     | 'ledger_transaction'
     | 'expected_payment'
-    | 'transaction'
-    | 'transaction_line_item';
+    | 'transaction';
 
   /**
    * An array of objects where each object contains the input params for a single
@@ -923,7 +922,7 @@ export namespace BulkRequestCreateParams {
 
     /**
      * The type of `vendor_code` being reported. Can be one of `bai2`, `bankprov`,
-     * `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`, `evolve`,
+     * `bnk_dev`, `cleartouch`, `currencycloud`, `cross_river`, `dwolla`,
      * `goldman_sachs`, `iso20022`, `jpmc`, `mx`, `silvergate`, `swift`, `us_bank`, or
      * others.
      */
