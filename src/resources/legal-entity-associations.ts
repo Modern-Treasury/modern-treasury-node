@@ -142,6 +142,8 @@ export interface ChildLegalEntity {
    */
   legal_structure:
     | 'corporation'
+    | 'estate'
+    | 'government_entity'
     | 'llc'
     | 'non_profit'
     | 'partnership'
@@ -417,12 +419,13 @@ export interface LegalEntityAssociationCreateParams {
   relationship_types: Array<'authorized_signer' | 'beneficial_owner' | 'control_person'>;
 
   /**
-   * The child legal entity.
+   * A new individual legal entity to create inline. Do not include associations
+   * under the child.
    */
   child_legal_entity?: Shared.ChildLegalEntityCreate;
 
   /**
-   * The ID of the child legal entity.
+   * The ID of an existing individual legal entity.
    */
   child_legal_entity_id?: string;
 

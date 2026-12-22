@@ -70,6 +70,7 @@ export interface PaymentReference {
     | 'chips_uid'
     | 'citibank_reference_number'
     | 'citibank_worldlink_clearing_system_reference_number'
+    | 'citibank_worldlink_fndref'
     | 'column_fx_quote_id'
     | 'column_reversal_pair_transfer_id'
     | 'column_transfer_id'
@@ -141,6 +142,7 @@ export interface PaymentReference {
     | 'usbank_payment_id'
     | 'usbank_pending_rtp_payment_id'
     | 'usbank_posted_rtp_payment_id'
+    | 'usbank_wire_application_reference'
     | 'wells_fargo_end_to_end_id'
     | 'wells_fargo_payment_id'
     | 'wells_fargo_trace_number'
@@ -159,7 +161,13 @@ export interface PaymentReference {
    * One of the referenceable types. This must be accompanied by the id of the
    * referenceable or will return an error.
    */
-  referenceable_type: 'payment_order' | 'reversal' | 'return' | 'incoming_payment_detail' | 'transaction';
+  referenceable_type:
+    | 'payment_order'
+    | 'reversal'
+    | 'return'
+    | 'incoming_payment_detail'
+    | 'transaction'
+    | 'payment_request';
 
   updated_at: string;
 }
